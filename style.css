@@ -1,0 +1,436 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    overflow-x: none;
+    overflow-y: none;
+    /* background-image: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%); */
+    /* background-color: beige; */
+    /* background-color: rgb(250, 250, 225); */
+    
+    background-color: #f4f2e9;
+
+}
+.navigation{
+    width: 100%;
+    height: 10vh;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,97,255,1) 0%, rgba(96,239,255,1) 100.7% ); */
+    /* box-shadow: 0px 0px 3px rgba(253,109,38,1); */
+    /* background-image: linear-gradient( 109.6deg,  rgb(47, 130, 255) 11.2%, rgb(113, 149, 255) 100.6% ); */
+    /* background-color: #f4f2e9; */
+    background-color: #c6c4b98b;
+}
+nav{
+    width: 100vw;
+}
+
+#navleft{
+    font-size: 1.5em;
+    /* color: #83828000; */
+    display: flex;
+}
+#navleft h2{
+   display: flex; 
+   color: #424040;
+   align-items: center;
+}
+#navlist{
+    margin-left: 10px;
+    margin-right: 10px;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* padding: 20px; */
+}
+
+#mainlogo{
+    width: 50px;
+    height: 50px;
+
+}
+#logoimg{
+    width: 20px;
+    height: 20px;
+}
+
+#navitems{
+    display: flex;
+    gap: 100px;
+    font-size: 1.2em;
+    
+}
+#navitems a{
+    color: #535151;
+    text-decoration: none;
+}
+
+#img1{
+    position: relative;
+    width: 20vw;
+    height: 40vh;
+    border-radius: 20px;
+    /* box-shadow: 01px 01px 4px black; */
+    box-shadow: 3px 3px 2px 1px rgb(255, 255, 255) ,4px 4px 0px 1px rgb(255, 8, 0) ;
+    /* transition-duration: .6s; */
+    /* transition:all 0.6 linear 0s; */
+    transition: all 1s ease-out;
+    overflow: hidden;
+}
+
+
+#img1:hover{
+    transform: scale(1.1);
+
+}
+
+#img2{
+    width: 20vw;
+    height: 40vh;
+    border-radius: 20px;
+    /* box-shadow: 01px 0px 3px black; */
+    box-shadow: 3px 3px 2px 1px rgb(255, 255, 255) ,4px 4px 0px 1px rgb(0, 60, 255) ;
+    transition: all 1s ease-out;
+    overflow: hidden;
+}
+
+#img2:hover{
+    transform: scale(1.1);
+
+}
+
+#img3{
+    width: 20vw;
+    height: 40vh;
+    border-radius: 20px;
+    /* box-shadow: 01px 0px 3px black; */
+    box-shadow: 3px 3px 2px 1px rgb(255, 255, 255) ,4px 4px 0px 1px rgb(0, 0, 0) ;
+    transition: all 1s ease-out;
+    overflow: hidden;
+}
+
+#img3:hover{
+    transform: scale(1.1);
+
+}
+
+#img4{
+    width: 20vw;
+    height: 40vh;
+    border-radius: 20px;
+    /* box-shadow: 01px 0px 3px black; */
+    box-shadow: 3px 3px 2px 1px rgb(255, 255, 255) ,4px 4px 0px 1px rgb(0, 60, 255) ;
+    transition: all 1s ease-out;
+    overflow: hidden;
+}
+
+#img4:hover{
+    transform: scale(1.1);
+
+}
+
+#img5{
+    width: 20vw;
+    height: 40vh;
+    border-radius: 20px;
+    /* box-shadow: 01px 0px 3px black; */
+    box-shadow: 3px 3px 2px 1px rgb(255, 255, 255) ,4px 4px 0px 1px rgb(0, 0, 0) ;
+    transition: all 1s ease-out;
+    overflow: hidden;
+    border: 1px solid rgba(7, 7, 7, 0.541);
+}
+
+#img5:hover{
+    transform: scale(1.1);
+
+}
+
+
+.content{
+    display: flex;
+    flex-direction: column;
+    overflow-x: none;
+    justify-content: center;
+
+}
+
+#content1{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+
+#content2{
+    position: relative;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    align-items: center;
+    /* height: 60vh; */
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+#content3{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#content4{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+#content5{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#content2 h2{
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#content1 h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+#content3 h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+#content4 h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+#content5 h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+#Box1{
+    width: 40vw;
+    height: 40vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#Box1 p{
+    
+    text-align: center;
+}
+
+#Box2{
+    width: 40vw;
+    height: 40vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#Box2 p{
+    
+    text-align: center;
+}
+
+#Box3{
+    width: 40vw;
+    height: 40vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#Box3 p{
+    
+    text-align: center;
+}
+
+#Box4{
+    width: 40vw;
+    height: 40vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#Box4 p{
+    
+    text-align: center;
+}
+
+#Box5{
+    width: 40vw;
+    height: 40vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+
+#Box5 p{
+    
+    text-align: center;
+}
+
+#Button1{
+    width: 8em;
+    height: 4ex;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background-color:rgb(97, 156, 239);
+} 
+#Button1:hover{
+    background-color:rgb(125, 169, 232) ;
+}
+
+#price1{
+    font-weight: bold;
+}
+
+#Button2{
+    width: 8em;
+    height: 4ex;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background-color:rgb(97, 156, 239);
+}
+#Button2:hover{
+    background-color:rgb(125, 169, 232) ;
+}
+
+
+#price2{
+    font-weight: bold;
+}
+
+#Button3{
+    width: 8em;
+    height: 4ex;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background-color:rgb(97, 156, 239);
+} 
+#Button3:hover{
+    background-color:rgb(125, 169, 232) ;
+}
+
+
+#price3{
+    font-weight: bold;
+}
+
+#Button4{
+    width: 8em;
+    height: 4ex;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background-color:rgb(97, 156, 239);
+} 
+#Button4:hover{
+    background-color:rgb(125, 169, 232) ;
+}
+
+
+#price4{
+    font-weight: bold;
+}
+
+#Button5{
+    width: 8em;
+    height: 4ex;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background-color:rgb(97, 156, 239);
+} 
+#Button5:hover{
+    background-color:rgb(125, 169, 232) ;
+}
+
+
+#price5{
+    font-weight: bold;
+}
+
+#Foot{
+    text-align: center;
+    /* background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,97,255,1) 0%, rgba(96,239,255,1) 100.7% );
+    box-shadow: 0px 0px 3px rgba(253,109,38,1); */
+    background-color: #fffcefeb;
+}
+
+
+
+
+
+
+@media (max-width: 700px) {
+    #navitems{
+        gap: 13px;
+    }
+    #navleft{
+    font-size: .8em;
+}
+
+.navigation{
+    justify-content: space-between;
+    align-items: center;
+}
+
+#mainlogo{
+    width: 30px;
+    height: 30px;
+}
+#navitems{
+    gap: 20px;
+    font-size: .8em;
+    
+}
+#logoimg{
+    width: 15px;
+    height: 15px;
+}
+}
+    
